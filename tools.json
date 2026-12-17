@@ -62,15 +62,6 @@
       "downloadUrl": ""
     },
     {
-      "id": 11,
-      "name": "數量上傳工具 (棄用)",
-      "url": "https://homejay-eup.github.io/quantity-dashboard/upload_tool.html",
-      "desc": "各作業類型資料上傳",
-      "category": "文件處理",
-      "icon": "settings",
-      "downloadUrl": ""
-    },
-    {
       "id": 15,
       "name": "各區持有過久設備追蹤表　　 (每季)",
       "url": "https://docs.google.com/spreadsheets/d/1omU6qhuHB86cw7uYgeU4y6nMv1MHnHMLmLXJLXYjsrk/edit?gid=981910424#gid=981910424",
