@@ -53,15 +53,6 @@
       "downloadUrl": ""
     },
     {
-      "id": 9,
-      "name": "品質分析圖表 (舊版) (棄用)",
-      "url": "https://homejay-eup.github.io/quality-dashboard/quality-dashboard.html",
-      "desc": "指定設備廠商品質分析 (尚未完善)",
-      "category": "資料分析",
-      "icon": "chart-bar",
-      "downloadUrl": ""
-    },
-    {
       "id": 15,
       "name": "各區持有過久設備追蹤表　　 (每季)",
       "url": "https://docs.google.com/spreadsheets/d/1omU6qhuHB86cw7uYgeU4y6nMv1MHnHMLmLXJLXYjsrk/edit?gid=981910424#gid=981910424",
